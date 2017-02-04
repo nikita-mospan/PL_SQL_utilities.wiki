@@ -1,4 +1,5 @@
-## Package name: _pk_util_log_
+## Package name: _pk_util_log_  
+
 
 ## Public constants:
 
@@ -6,4 +7,18 @@
 |:------------------:|:-----:|:----------------------------------------------------------------------------------------------------------:|
 | g_status_completed | 'C'   | Completed - means that PL/SQL activity specified by the logging entry completed without throwing exception |
 | g_status_running   | 'R'   | Running - means that PL/SQL activity specified by the logging entry is still running                       |
-| g_status_failed    | 'F'   | Failed - means that PL/SQL activity specified by the logging entry failed (i.e. exception was thrown)      |
+| g_status_failed    | 'F'   | Failed - means that PL/SQL activity specified by the logging entry failed (i.e. exception was thrown)      |  
+
+## API 
+
+### Procedure: stop_logging
+### Procedure: resume_logging
+### Function : get_start_log_id
+### Procedure: open_next_level
+### Procedure: log_record
+### Procedure: set_log_name
+### Procedure: get_log_name
+### Function : get_current_log_id
+### Procedure: close_level_success
+### Procedure: close_level_fail
+### Procedure: add_clob_text
