@@ -12,7 +12,16 @@
 ## API 
 
 ### Procedure: stop_logging
+_Description_: Clear session logging variables, so that the next logging attempt will be made into the new logging hierarchy.
+_No parameters_
+
 ### Procedure: resume_logging
+_Description_: Initialize logging context based on the parent log id passed as parameter.
+
+| Parameter name  | Type                              | Description                                           |
+|-----------------|-----------------------------------|-------------------------------------------------------|
+| p_parent_log_id | tech_log_table.parent_log_id%TYPE | Parent log id from which logging context is restored. |
+
 ### Function : get_start_log_id
 ### Procedure: open_next_level
 ### Procedure: log_record
